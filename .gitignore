@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database file
+*.db
+
+# VSCode settings (se estiver usando VSCode)
+.vscode/
+
+# Configs sensíveis ou locais (se quiser)
+instance/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# macOS system files
+.DS_Store
