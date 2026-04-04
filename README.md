@@ -28,8 +28,8 @@ O sistema permite realizar operações completas de CRUD (Create, Read, Update e
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/0f4el/Atividades-em-sala-CRUD.git
-cd Atividades-em-sala-CRUD
+git clone https://github.com/0f4el/Atividade-em-sala---ORM
+cd Atividade-em-sala---ORM
 ```
 
 ---
